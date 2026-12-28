@@ -50,8 +50,8 @@ export default function ProductDetailPage({
     const extras = [
       product.image,
       ...sameCat,
-      "/images/editorial-hands.jpg",
-      "/images/hero-atelier.jpg",
+      "/images/editorial-hands.webp",
+      "/images/hero-atelier.webp",
     ];
     return Array.from(new Set(extras)).slice(0, 3);
   }, [product]);

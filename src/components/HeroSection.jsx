@@ -95,7 +95,7 @@ export default function HeroSection() {
               {/* Main Framed Editorial Photo */}
               <div className="relative aspect-[16/11] sm:aspect-[16/10] w-full overflow-hidden rounded-[28px] border border-[#E8DDD3] bg-[#F7F1E5] shadow-[0_24px_60px_rgba(77,32,40,0.10)]">
                 <img
-                  src="/images/hero-atelier.jpg"
+                  src="/images/hero-atelier.webp"
                   alt="Handmade crochet rose bouquet, ivory crochet handbag, and cotton yarn skeins crafted by Crochet By Bushra Noor"
                   className="w-full h-full object-cover object-center transition-transform duration-700 ease-out hover:scale-[1.03]"
                 />

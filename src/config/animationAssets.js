@@ -22,7 +22,7 @@ export const ANIMATION_ASSETS = {
      * with a soft organic frame so real crochet photography is revealed row by row.
      */
     frockPhoto: "/images/animations/baby-frock-cutout.png",
-    fallbackPhoto: "/images/cat-baby.jpg",
+    fallbackPhoto: "/images/cat-baby.webp",
     crochetHook: "/images/animations/crochet-hook-placeholder.png",
     yarnBall: "/images/animations/yarn-ball-placeholder.png",
     crochetFlower: "/images/animations/crochet-flower-placeholder.png",

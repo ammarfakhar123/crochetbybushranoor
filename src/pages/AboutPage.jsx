@@ -30,7 +30,7 @@ export default function AboutPage() {
             <div className="lg:col-span-6">
               <div className="aspect-[4/3] overflow-hidden rounded-[28px] border border-[#E8DDD3] bg-[#F7F1E5] shadow-[0_20px_50px_rgba(77,32,40,0.08)]">
                 <img
-                  src="/images/editorial-hands.jpg"
+                  src="/images/editorial-hands.webp"
                   alt="Artisan hands crocheting dusty rose yarn at Crochet By Bushra Noor"
                   className="w-full h-full object-cover"
                 />

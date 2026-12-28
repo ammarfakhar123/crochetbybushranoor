@@ -231,7 +231,7 @@ export default function YarnBasketCategories({ showHeaderLink = true }) {
                 <img
                   src={category.image}
                   alt={category.name}
-                  loading="lazy"
+                  decoding="async"
                   className="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.05]"
                 />
                 <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#2F1D21]/30 via-transparent to-transparent opacity-60 group-hover:opacity-40 transition-opacity duration-300" />

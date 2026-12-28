@@ -40,7 +40,7 @@ export default function CategoriesPage() {
                       <img
                         src={category.image}
                         alt={category.name}
-                        loading="lazy"
+                        decoding="async"
                         className="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.05]"
                       />
                       <span className="absolute top-4 left-4 px-3 py-1 rounded-full bg-[#FEFCF0]/92 backdrop-blur-sm border border-[#E8DDD3] text-[10px] font-semibold uppercase tracking-[0.14em] text-[#4D2028]">
