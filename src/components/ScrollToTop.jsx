@@ -1,15 +1,21 @@
 import { useLayoutEffect } from "react";
 import { useLocation } from "react-router-dom";
+import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
+
+gsap.registerPlugin(ScrollTrigger);
 
 export default function ScrollToTop() {
   const { pathname, search } = useLocation();
 
   useLayoutEffect(() => {
     window.scrollTo({ top: 0, left: 0, behavior: "instant" });
-    // Ensure GSAP recalculates cleanly on route change without stale pin spacers
     const raf = window.requestAnimationFrame(() => {
-      ScrollTrigger.refresh();
+      try {
+        ScrollTrigger.refresh();
+      } catch {
+        // Ignore refresh if no active triggers
+      }
     });
     return () => window.cancelAnimationFrame(raf);
   }, [pathname, search]);

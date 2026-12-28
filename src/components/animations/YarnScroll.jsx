@@ -367,6 +367,7 @@ export default function YarnScroll() {
   }, []);
 
   return (
+    <div className="relative">
     <section
       ref={sectionRef}
       id="home"
@@ -732,5 +733,6 @@ export default function YarnScroll() {
         </div>
       </div>
     </section>
+    </div>
   );
 }
